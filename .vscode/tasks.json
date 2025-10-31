@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Driver",
+            "type": "shell",
+            "command": "make",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Clean Build",
+            "type": "shell",
+            "command": "make clean",
+            "problemMatcher": []
+        },
+        {
+            "label": "Load Module",
+            "type": "shell",
+            "command": "sudo insmod dispdriver.ko",
+            "problemMatcher": []
+        },
+        {
+            "label": "Unload Module",
+            "type": "shell",
+            "command": "sudo rmmod dispdriver",
+            "problemMatcher": []
+        },
+        {
+            "label": "View Kernel Messages",
+            "type": "shell",
+            "command": "dmesg | tail -20",
+            "problemMatcher": []
+        }
+    ]
+}
